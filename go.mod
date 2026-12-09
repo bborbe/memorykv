@@ -1,14 +1,14 @@
 module github.com/bborbe/memorykv
 
-go 1.27.4
+go 1.27.5
 
 require (
-	github.com/bborbe/errors v1.7.1
-	github.com/bborbe/kv v1.21.31
+	github.com/bborbe/errors v1.7.2
+	github.com/bborbe/kv v1.21.32
 	github.com/golang/glog v1.2.5
-	github.com/onsi/ginkgo/v2 v2.34.0
-	github.com/onsi/gomega v1.44.0
-	golang.org/x/exp v0.0.0-20261124000051-d6646c509b6d
+	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/onsi/gomega v1.45.0
+	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf
 )
 
 require (
@@ -18,7 +18,7 @@ require (
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261118010117-084b33a85f63 // indirect
+	github.com/google/pprof v0.0.0-20261207092506-5fc685c84086 // indirect
 	github.com/gorilla/mux v1.8.1 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
@@ -33,7 +33,7 @@ require (
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
-	golang.org/x/tools v0.53.0 // indirect
+	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
