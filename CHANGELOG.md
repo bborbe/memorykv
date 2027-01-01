@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: update github.com/bborbe/errors to v1.7.5, github.com/bborbe/kv to v1.21.34, github.com/onsi/ginkgo/v2 to v2.41.1, github.com/onsi/gomega to v1.47.7, golang.org/x/exp to v0.0.0-20261221221335-b60be12c2001
+
 ## v1.7.5
 
 - chore: update go module dependencies
